@@ -1,0 +1,14 @@
+/* Write your CSS here */
+.logout-button {
+  color: #303150;
+  background-color: #f8fafc;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-radius: 12px;
+  padding-left: 12px;
+  padding-right: 12px;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
